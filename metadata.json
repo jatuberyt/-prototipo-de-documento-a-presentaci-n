@@ -1,0 +1,5 @@
+{
+  "name": "SlideGen.ai Suite",
+  "description": "An AI-powered suite to convert documents to presentations, generate cinematic videos with Veo, and create high-fidelity images with Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
